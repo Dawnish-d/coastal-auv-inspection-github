@@ -1,0 +1,140 @@
+[
+  {
+    "name": "pier_0",
+    "kind": "cylinder",
+    "x": 5.0,
+    "y": 0.0,
+    "z": -3.85,
+    "radius": 1.15,
+    "height": 9.3,
+    "color": ".32 .28 .24 1"
+  },
+  {
+    "name": "pier_1",
+    "kind": "cylinder",
+    "x": 9.0,
+    "y": 5.0,
+    "z": -4.6,
+    "radius": 1.45,
+    "height": 10.4,
+    "color": ".32 .28 .24 1"
+  },
+  {
+    "name": "pier_2",
+    "kind": "cylinder",
+    "x": 14.0,
+    "y": -8.0,
+    "z": -4.5,
+    "radius": 0.9,
+    "height": 10.2,
+    "color": ".32 .28 .24 1"
+  },
+  {
+    "name": "reef_0",
+    "kind": "box",
+    "x": 3.5,
+    "y": -9.0,
+    "z": -7.3,
+    "size": [
+      2.8,
+      2.0,
+      2.6
+    ],
+    "color": ".17 .23 .20 1",
+    "irregular": true
+  },
+  {
+    "name": "reef_1",
+    "kind": "box",
+    "x": 15.5,
+    "y": 10.0,
+    "z": -8.2,
+    "size": [
+      3.0,
+      2.2,
+      3.0
+    ],
+    "color": ".17 .23 .20 1",
+    "irregular": true
+  },
+  {
+    "name": "seabed_step",
+    "kind": "box",
+    "x": -1.0,
+    "y": -7.0,
+    "z": -6.2,
+    "size": [
+      3.0,
+      3.0,
+      1.4
+    ],
+    "color": ".40 .36 .25 1"
+  },
+  {
+    "name": "inspection_pipe",
+    "kind": "cylinder",
+    "x": 12.0,
+    "y": -10.0,
+    "z": -9.2,
+    "radius": 0.48,
+    "height": 5.0,
+    "horizontal": true,
+    "color": ".43 .22 .12 1"
+  },
+  {
+    "name": "hanging_net",
+    "kind": "box",
+    "x": 15.0,
+    "y": 6.0,
+    "z": -3.5,
+    "size": [
+      0.25,
+      5.0,
+      4.8
+    ],
+    "color": ".18 .38 .32 1",
+    "net": true
+  },
+  {
+    "name": "hanging_cables",
+    "kind": "box",
+    "x": 16.0,
+    "y": -4.0,
+    "z": -3.0,
+    "size": [
+      1.8,
+      1.8,
+      5.4
+    ],
+    "color": ".24 .32 .26 1",
+    "net": true
+  },
+  {
+    "name": "ice_large",
+    "kind": "box",
+    "x": 3.0,
+    "y": 7.0,
+    "z": -1.24,
+    "size": [
+      4.4,
+      3.8,
+      3.12
+    ],
+    "color": ".93 .97 1 1",
+    "ice": true
+  },
+  {
+    "name": "ice_small",
+    "kind": "box",
+    "x": 11.0,
+    "y": -6.0,
+    "z": -0.62,
+    "size": [
+      2.8,
+      2.2,
+      1.72
+    ],
+    "color": ".93 .97 1 1",
+    "ice": true
+  }
+]

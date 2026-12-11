@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11T15:41:18.405959+08:00",
+  "source_workspace": "~/experiment/coastal_auv_ws",
+  "version": "多障碍与平滑控制版（2026-11-15），2026-12-11源码整理",
+  "checks": {
+    "fresh_colcon_build": "PASS: 1 package finished [5.63s]",
+    "python_ast": "PASS",
+    "xml_sdf_dae_parse": "PASS",
+    "markdown_local_links": "PASS",
+    "bash_syntax": "PASS",
+    "gitignore_build_install_log_results_cache": "PASS"
+  },
+  "source_changes": [
+    "scripts/stop.py：固定工作空间路径改为脚本相对路径",
+    "scripts/safety_validation.py：固定工作空间路径改为脚本相对路径"
+  ],
+  "simulation_rerun": false,
+  "original_workspace_modified": false,
+  "remote_repository_created": false,
+  "pushed": false
+}

@@ -1,0 +1,19 @@
+slam_toolbox:
+  ros__parameters:
+    base_frame: base_link
+    do_loop_closing: true
+    map_frame: map
+    map_update_interval: 2.0
+    max_laser_range: 20.0
+    minimum_time_interval: 0.2
+    minimum_travel_distance: 0.15
+    minimum_travel_heading: 0.1
+    mode: mapping
+    odom_frame: odom
+    resolution: 0.2
+    scan_topic: /scan
+    solver_plugin: solver_plugins::CeresSolver
+    transform_publish_period: 0.0
+    transform_timeout: 0.5
+    use_scan_matching: true
+    use_sim_time: true

@@ -1,0 +1,25 @@
+# ROS 2 / colcon outputs
+/build/
+/install/
+/log/
+/results/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local credentials and archives
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+*.tar.gz

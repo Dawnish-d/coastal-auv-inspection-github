@@ -1,0 +1,188 @@
+[
+  {
+    "case": "far_clear",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_clear_1794727049628379801.png",
+    "coefficients_m_inverse": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "centre_water_distance_m": 2.808812021087776,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "measured_linear_transmission": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "expected_transmission": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_transmission_error": 0.0
+  },
+  {
+    "case": "far_standard",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_standard_1794727050951040638.png",
+    "coefficients_m_inverse": [
+      0.22,
+      0.1,
+      0.065
+    ],
+    "centre_water_distance_m": 2.8013277014414353,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      21.0,
+      105.0,
+      32.0
+    ],
+    "measured_linear_transmission": [
+      0.5472913875463281,
+      0.7521175076105348,
+      0.8187212820213713
+    ],
+    "expected_transmission": [
+      0.5399427888692906,
+      0.7556834030287333,
+      0.8335294034288389
+    ],
+    "max_transmission_error": 0.014808121407467567
+  },
+  {
+    "case": "far_turbid",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_turbid_1794727052452416969.png",
+    "coefficients_m_inverse": [
+      0.45,
+      0.2,
+      0.12
+    ],
+    "centre_water_distance_m": 2.7968559025532,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      13.0,
+      92.0,
+      29.0
+    ],
+    "measured_linear_transmission": [
+      0.2937303039695427,
+      0.5698150511645054,
+      0.6964357812511989
+    ],
+    "expected_transmission": [
+      0.2840556399890162,
+      0.5715683655052873,
+      0.7148927786366742
+    ],
+    "max_transmission_error": 0.01845699738547535
+  },
+  {
+    "case": "near_clear",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_clear_1794727082460810842.png",
+    "coefficients_m_inverse": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "centre_water_distance_m": 1.3028969510737556,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "measured_linear_transmission": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "expected_transmission": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_transmission_error": 0.0
+  },
+  {
+    "case": "near_standard",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_standard_1794727084154427798.png",
+    "coefficients_m_inverse": [
+      0.22,
+      0.1,
+      0.065
+    ],
+    "centre_water_distance_m": 1.2976461402618722,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      26.0,
+      113.0,
+      34.0
+    ],
+    "measured_linear_transmission": [
+      0.7538870545431567,
+      0.8792009130774506,
+      0.9067188885472955
+    ],
+    "expected_transmission": [
+      0.7516517578483913,
+      0.8783021467054727,
+      0.9191122696564044
+    ],
+    "max_transmission_error": 0.012393381109108814
+  },
+  {
+    "case": "near_turbid",
+    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_turbid_1794727085939385644.png",
+    "coefficients_m_inverse": [
+      0.45,
+      0.2,
+      0.12
+    ],
+    "centre_water_distance_m": 1.294004943882284,
+    "centre_raw_rgb": [
+      31.0,
+      120.0,
+      36.0
+    ],
+    "centre_processed_rgb": [
+      21.0,
+      106.0,
+      33.0
+    ],
+    "measured_linear_transmission": [
+      0.5472913875463281,
+      0.7673723683093281,
+      0.8620651659047371
+    ],
+    "expected_transmission": [
+      0.5586108387619668,
+      0.7719766401586549,
+      0.8561749070166945
+    ],
+    "max_transmission_error": 0.01131945121563871
+  }
+]
