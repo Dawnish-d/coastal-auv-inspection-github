@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八推进器分配实验 · Coastal AUV</title>
+<style>
+*{box-sizing:border-box}
+body{background:#071925;color:#e4f3f5;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1120px;margin:auto;padding:24px}
+canvas{display:block;width:100%;touch-action:none;cursor:grab;border-radius:14px}
+canvas:active{cursor:grabbing}
+nav,.axes{display:flex;flex-wrap:wrap;gap:8px}
+nav{margin:18px 0;align-items:center}
+button{cursor:pointer;border-radius:7px;font:inherit;padding:.36em .94em;color:inherit;background:#102c3d;border:1px solid #305367}
+button:hover{background:#1d4155}
+button[aria-pressed=true]{background:#89eadb;color:#092536;border-color:#89eadb}
+h1{font-size:1.4rem;margin:0 0 12px}
+p,small{color:#adc6d1}
+nav small{margin-left:auto}
+#values{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+#values div{background:#102c3d;padding:10px;text-align:center;font:600 1.05em/1.7 monospace;border-radius:7px}
+@media(max-width:700px){main{padding:12px}#values{grid-template-columns:repeat(4,1fr)}nav small{margin:0}}
+</style>
+<main>
+<canvas width="1800" height="850" aria-label="按艇体坐标显示八个推进器及推力方向。使用下方按钮切换视角和六个自由度。"></canvas>
+<nav><button id="iso">斜视</button><button id="top">俯视</button><button id="side">侧上方</button><button id="tags" aria-pressed="true">编号与推力</button><small>拖动艇体旋转，双击复位</small></nav>
+<h1>单轴推力分配</h1>
+<div class="axes"></div>
+<div id="replay" hidden>
+  <label>2026-11-15 多障碍任务 · 仿真时间
+  <input id="time" type="range" min="0" step="1" style="width:100%;accent-color:#58e2d1"></label>
+</div>
+<p id="note" role="status">正在读取本地艇体网格与世界文件…</p>
+<div id="values"></div>
+<p>单轴示例按最小范数分配 20 N 的力或 10 N·m 的力矩。“仿真记录”取自实际控制器输出，拖动时间轴可查看每一路的指令。箭头表示方向，数值以读数为准。⊙ 朝向观察者，⊗ 远离观察者。此页不连接 ROS。</p>
+<small>位置取自 coastal.sdf，艇壳来自 Tethys 网格。标记透过艇壳显示，旋转至重叠时可切换俯视。正向为 x 向艏、y 向左舷、z 向上。</small>
+</main>
+<script src="viewer.js"></script>
+</html>

@@ -6,5 +6,9 @@
 *.sdf text eol=lf
 *.rviz text eol=lf
 *.md text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
 *.png binary
 *.stl binary

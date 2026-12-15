@@ -1,7 +1,7 @@
 [
   {
     "case": "far_clear",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_clear_1794727049628379801.png",
+    "file": "optical/optical_far_clear_1794727049628379801.png",
     "coefficients_m_inverse": [
       0.0,
       0.0,
@@ -32,7 +32,7 @@
   },
   {
     "case": "far_standard",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_standard_1794727050951040638.png",
+    "file": "optical/optical_far_standard_1794727050951040638.png",
     "coefficients_m_inverse": [
       0.22,
       0.1,
@@ -63,7 +63,7 @@
   },
   {
     "case": "far_turbid",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_far_turbid_1794727052452416969.png",
+    "file": "optical/optical_far_turbid_1794727052452416969.png",
     "coefficients_m_inverse": [
       0.45,
       0.2,
@@ -94,7 +94,7 @@
   },
   {
     "case": "near_clear",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_clear_1794727082460810842.png",
+    "file": "optical/optical_near_clear_1794727082460810842.png",
     "coefficients_m_inverse": [
       0.0,
       0.0,
@@ -125,7 +125,7 @@
   },
   {
     "case": "near_standard",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_standard_1794727084154427798.png",
+    "file": "optical/optical_near_standard_1794727084154427798.png",
     "coefficients_m_inverse": [
       0.22,
       0.1,
@@ -156,7 +156,7 @@
   },
   {
     "case": "near_turbid",
-    "file": "/home/dawnish/experiment/coastal_auv_ws/results/v2_scene/optical_near_turbid_1794727085939385644.png",
+    "file": "optical/optical_near_turbid_1794727085939385644.png",
     "coefficients_m_inverse": [
       0.45,
       0.2,

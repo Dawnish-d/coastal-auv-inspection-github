@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ice_large",
+    "submerged_volume_fraction": 0.9115167040239086,
+    "bottom_z": -2.8,
+    "top_z": 0.32000000000000006,
+    "fixed": true
+  },
+  {
+    "name": "ice_small",
+    "submerged_volume_fraction": 0.8912562512257307,
+    "bottom_z": -1.48,
+    "top_z": 0.24,
+    "fixed": true
+  }
+]

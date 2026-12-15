@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Export measured routes, final-depth points and camera comparisons."""
+import argparse
 import json
 from pathlib import Path
 import numpy as np
@@ -8,10 +9,16 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 workspace = Path(__file__).resolve().parents[1]
-output = workspace/'results/v2_scene'
-cases = json.loads((output/'acceptance.json').read_text())
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--archive', action='store_true', help='Plot the included reference run.')
+args = parser.parse_args()
+output = workspace/'results'/('archive_plots' if args.archive else 'v2_scene')
+source = workspace/'docs/data' if args.archive else output
+prefix = 'v2_scene_' if args.archive else ''
+cases = json.loads((source/(prefix+'acceptance.json')).read_text())
+output.mkdir(parents=True, exist_ok=True)
 end_time = next(row['status']['sim_time'] for row in cases if row['case'] == 'return_home')
-trace = np.genfromtxt(output/'trajectory.csv', delimiter=',', names=True, dtype=None, encoding='utf8')
+trace = np.genfromtxt(source/'trajectory.csv', delimiter=',', names=True, dtype=None, encoding='utf8')
 trace = trace[trace['sim_time'] <= end_time]
 figure, axes = plt.subplots(1, 2, figsize=(13, 6))
 for obstacle in json.loads((workspace/'src/coastal_auv/config/obstacles.json').read_text()):
@@ -51,11 +58,12 @@ axes[1].legend()
 figure.tight_layout()
 figure.savefig(output/'routes_and_depth.png',dpi=150)
 plt.close(figure)
-optical_file=output/'optical_validation.json'
+optical_file=source/(prefix+'optical_validation.json')
 if optical_file.exists():
     figure,axes=plt.subplots(2,3,figsize=(12,6))
     for axis,row in zip(axes.flat,json.loads(optical_file.read_text())):
-        axis.imshow(plt.imread(row['file']))
+        image = Path(row['file'])
+        axis.imshow(plt.imread(image if image.is_absolute() else source/image))
         axis.set_title(f"{row['case']} | {row['centre_water_distance_m']:.2f} m")
         axis.axis('off')
     figure.tight_layout()

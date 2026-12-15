@@ -1,0 +1,13 @@
+{
+  "distinct_maps": 199,
+  "first": {
+    "stamp": 1.2,
+    "observed_cells": 387,
+    "digest": "1d8f8592bbb77f49af5ed35a282da26fe60213b385f88369baf808b7aa41ca30"
+  },
+  "last": {
+    "stamp": 346.0,
+    "observed_cells": 16837,
+    "digest": "812a14fcd3e7269926a793edb6d42b8027ad49d8d0c8f57afc1e0c856ab8fe20"
+  }
+}

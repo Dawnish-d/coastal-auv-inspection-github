@@ -57,7 +57,7 @@
     "wall_seconds": 169.78224392499988,
     "status": {
       "state": "SUCCEEDED",
-      "detail": "Stable pose achieved, photograph /home/dawnish/experiment/coastal_auv_ws/results/v2_scene/inspection_1794726398873651749.png",
+      "detail": "Stable pose achieved, photograph inspection_1794726398873651749.png",
       "target": [
         10.0,
         0.0,
@@ -28723,7 +28723,7 @@
     "wall_seconds": 148.63592158400024,
     "status": {
       "state": "SUCCEEDED",
-      "detail": "Stable pose achieved, photograph /home/dawnish/experiment/coastal_auv_ws/results/v2_scene/inspection_1794726547202182047.png",
+      "detail": "Stable pose achieved, photograph inspection_1794726547202182047.png",
       "target": [
         10.0,
         9.0,
@@ -50267,7 +50267,7 @@
     "wall_seconds": 111.88462519400036,
     "status": {
       "state": "SUCCEEDED",
-      "detail": "Stable pose achieved, photograph /home/dawnish/experiment/coastal_auv_ws/results/v2_scene/inspection_1794726659864600272.png",
+      "detail": "Stable pose achieved, photograph inspection_1794726659864600272.png",
       "target": [
         3.0,
         7.0,
@@ -62623,7 +62623,7 @@
     "wall_seconds": 102.13589319699986,
     "status": {
       "state": "SUCCEEDED",
-      "detail": "Stable pose achieved, photograph /home/dawnish/experiment/coastal_auv_ws/results/v2_scene/inspection_1794726764194471203.png",
+      "detail": "Stable pose achieved, photograph inspection_1794726764194471203.png",
       "target": [
         -1.0,
         8.0,
@@ -66721,7 +66721,7 @@
     "wall_seconds": 136.13809506799998,
     "status": {
       "state": "SUCCEEDED",
-      "detail": "Stable pose achieved, photograph /home/dawnish/experiment/coastal_auv_ws/results/v2_scene/inspection_1794726900753635966.png",
+      "detail": "Stable pose achieved, photograph inspection_1794726900753635966.png",
       "target": [
         0.0,
         0.0,
