@@ -1,0 +1,6 @@
+{"sim_time": 5.11, "state": "CANCELED", "detail": "Position, depth and attitude hold requested", "goal": null}
+{"sim_time": 5.5, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 5.775, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 6.055000000000001, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 6.405, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [3.5, -9.0, 4.5, 0.13962634015954636, -0.10471975511965978, 0.0]}
+{"sim_time": 10.8, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [3.5, -9.0, 4.5, 0.13962634015954636, -0.10471975511965978, 0.0]}

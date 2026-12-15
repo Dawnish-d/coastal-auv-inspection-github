@@ -1,0 +1,4 @@
+Starting >>> coastal_auv
+Finished <<< coastal_auv [5.62s]
+
+Summary: 1 package finished [7.48s]

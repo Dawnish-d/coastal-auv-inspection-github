@@ -1,6 +1,22 @@
 # 八个推进器怎样控制六个自由度
 
-[返回首页](../README.md) · [任务实录](walkthrough.md) · [运行说明](running.md)
+[返回首页](../README.md) · [巡检视频](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/) · [操作图解](walkthrough.md) · [运行说明](running.md)
+
+## 在 Gazebo 中观察艇体
+
+| 左前上方 | 正俯视 · 艇艏朝左 |
+| --- | --- |
+| ![左前上方近景](inspection/front.png) | ![艇艏向左，艇体两侧各三个标记](inspection/top.png) |
+| 左舷平视 | 艉部斜视 |
+| ![球形标记在侧面有重叠](inspection/side.png) | ![尾翼和尾桨网格](inspection/aft.png) |
+| 起点与立柱 | 绕行中的航行器 |
+| ![起点看第一根立柱](inspection/pier.png) | ![绕行时立柱与艇体同框](inspection/pass.png) |
+
+这六张图保留了 Gazebo 原始画面。前五张来自 A 批初始悬停，最后一张来自 B 批仿真时间约 37.5 s。首柱直径 2.30 m，透视会影响画面中的尺寸比例。[打开高清图集](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/#hull)
+
+## 球形标记与推力方向
+
+对照上下两张俯视图时留意艇艏方向。上方原图艇艏朝左，下方示意图艇艏朝右。原图中外侧六个球形标记分属垂推和纵推，T6、T7 位于艇壳内。下图按关节坐标显示全部通道。
 
 [![点击打开交互演示。俯视图中艇艏向右，正向垂推朝向读者](images/thrusters-top.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/)
 

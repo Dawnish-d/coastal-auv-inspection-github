@@ -1,0 +1,54 @@
+[
+  {
+    "case": "reject_shore",
+    "passed": true,
+    "wall_seconds": 1.1741742399999566,
+    "status": {
+      "state": "REJECTED",
+      "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance",
+      "target": null,
+      "errors": {},
+      "sim_time": 5.5,
+      "collision_count": 0
+    }
+  },
+  {
+    "case": "reject_unreachable_attitude",
+    "passed": true,
+    "wall_seconds": 1.2029109420000168,
+    "status": {
+      "state": "REJECTED",
+      "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance",
+      "target": null,
+      "errors": {},
+      "sim_time": 5.705,
+      "collision_count": 0
+    }
+  },
+  {
+    "case": "reject_hanging_net",
+    "passed": true,
+    "wall_seconds": 1.193789053999808,
+    "status": {
+      "state": "REJECTED",
+      "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance",
+      "target": null,
+      "errors": {},
+      "sim_time": 6.010000000000001,
+      "collision_count": 0
+    }
+  },
+  {
+    "case": "reject_deep_reef",
+    "passed": true,
+    "wall_seconds": 1.056394993999902,
+    "status": {
+      "state": "REJECTED",
+      "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance",
+      "target": null,
+      "errors": {},
+      "sim_time": 6.4,
+      "collision_count": 0
+    }
+  }
+]

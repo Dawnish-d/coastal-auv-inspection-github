@@ -1,6 +1,6 @@
 # 运行与复现
 
-[返回首页](../README.md) · [图解操作](walkthrough.md) · [验收结果](场景与控制改进验收.md)
+[返回首页](../README.md) · [图解操作](walkthrough.md) · [独立复现](replication.md) · [基线实验](场景与控制改进验收.md)
 
 ## 在线查看与离线使用
 
@@ -43,7 +43,7 @@ rosdep install --from-paths src --ignore-src -y --rosdistro humble
 colcon build --symlink-install
 ```
 
-[依赖声明](../src/coastal_auv/package.xml)包含导航、建图、桥接和图形组件。[联合启动文件](../src/coastal_auv/launch/inspection.launch.py)由脚本以 `full:=true` 启动。2026-12-11 的虚拟机记录确认当时的源码包全新构建成功，仿真指标取自独立实验记录。
+[依赖声明](../src/coastal_auv/package.xml)包含导航、建图、桥接和图形组件。[联合启动文件](../src/coastal_auv/launch/inspection.launch.py)由脚本以 `full:=true` 启动。2026-12-15 在已安装依赖的 Ubuntu 22.04.5 虚拟机中从公开提交 `1b066ec` 全新构建并完成[独立验收](replication.md)。
 
 ## 启动与停止
 
@@ -77,6 +77,8 @@ python3 scripts/optical_validation.py
 ```
 
 第一条命令测试岸坡、越限姿态、网具、暗礁、两组巡检、冰下通行、上浮拒绝、浅水目标和返航。第二条核对全部十项结果，并检查碰撞计数及成功误差。第三条驶向靶板，采集两处距离、三种水质的照片。时间以仿真时钟为准，软件渲染可能比实时慢。
+
+建议在光学测试和手动操作之前封存验收结果。单独一轮扩展验收可加 `--events results/本次目录/mission_events.jsonl` 核对完成与拒绝的次数和顺序。若混入其他目标，请单独重跑。连续拒绝时，单看报告中的 `passed` 可能重复计算上一次反馈，详见[异常复盘](replication.md)。
 
 | 想查看的内容 | 默认位置 |
 | --- | --- |

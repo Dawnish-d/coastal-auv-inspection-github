@@ -1,0 +1,4 @@
+[panel-10] X connection to :85 broken (explicit kill or server shutdown).
+[rviz2-20] The X11 connection broke: I/O error (code 1)
+[rviz2-20] X connection to :85 broken (explicit kill or server shutdown).
+[ign gazebo-1] XIO:  fatal IO error 29 (Illegal seek) on X server ":85"

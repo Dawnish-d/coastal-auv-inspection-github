@@ -1,0 +1,9 @@
+{"sim_time": 5.010000000000001, "state": "CANCELED", "detail": "Position, depth and attitude hold requested", "goal": null}
+{"sim_time": 5.6000000000000005, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 5.930000000000001, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 6.24, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 6.53, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 6.845000000000001, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 11.200000000000001, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 83.16000000000001, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 83.7, "state": "FAILED", "detail": "Range or processed camera feedback timeout, holding current pose", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}

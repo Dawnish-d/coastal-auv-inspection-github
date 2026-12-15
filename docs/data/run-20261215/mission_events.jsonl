@@ -1,0 +1,31 @@
+{"sim_time": 13.71, "state": "CANCELED", "detail": "Position, depth and attitude hold requested", "goal": null}
+{"sim_time": 14.120000000000001, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 14.425, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 14.735000000000001, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 14.97, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": null}
+{"sim_time": 15.245000000000001, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 19.605, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 91.485, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 98.30000000000001, "state": "PHOTOGRAPH", "detail": "Saving attenuated camera photograph", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 98.485, "state": "SUCCEEDED", "detail": "Stable pose achieved, photograph /tmp/auv1215/results/20261215_155326/inspection_1797321501038767605.png", "goal": [10.0, 0.0, 4.5, 0.13962634015954636, -0.10471975511965978, 1.5707963267948963]}
+{"sim_time": 98.96000000000001, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [10.0, 9.0, 5.0, -0.12217304763960307, 0.08726646259971647, -1.5707963267948963]}
+{"sim_time": 103.30000000000001, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [10.0, 9.0, 5.0, -0.12217304763960307, 0.08726646259971647, -1.5707963267948963]}
+{"sim_time": 169.865, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [10.0, 9.0, 5.0, -0.12217304763960307, 0.08726646259971647, -1.5707963267948963]}
+{"sim_time": 175.9, "state": "PHOTOGRAPH", "detail": "Saving attenuated camera photograph", "goal": [10.0, 9.0, 5.0, -0.12217304763960307, 0.08726646259971647, -1.5707963267948963]}
+{"sim_time": 176.08, "state": "SUCCEEDED", "detail": "Stable pose achieved, photograph /tmp/auv1215/results/20261215_155326/inspection_1797321692282427990.png", "goal": [10.0, 9.0, 5.0, -0.12217304763960307, 0.08726646259971647, -1.5707963267948963]}
+{"sim_time": 176.525, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 179.3, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 225.32000000000002, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 232.705, "state": "PHOTOGRAPH", "detail": "Saving attenuated camera photograph", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 232.775, "state": "SUCCEEDED", "detail": "Stable pose achieved, photograph /tmp/auv1215/results/20261215_155326/inspection_1797321851926590255.png", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 233.22000000000003, "state": "REJECTED", "detail": "Target outside depth/attitude limits or insufficient obstacle/seabed clearance", "goal": [3.0, 7.0, 4.5, 0.06981317007977318, -0.05235987755982989, 3.141592653589793]}
+{"sim_time": 233.705, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [-1.0, 8.0, 2.4, -0.06981317007977318, 0.05235987755982989, 0.0]}
+{"sim_time": 234.9, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [-1.0, 8.0, 2.4, -0.06981317007977318, 0.05235987755982989, 0.0]}
+{"sim_time": 269.89500000000004, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [-1.0, 8.0, 2.4, -0.06981317007977318, 0.05235987755982989, 0.0]}
+{"sim_time": 286.1, "state": "PHOTOGRAPH", "detail": "Saving attenuated camera photograph", "goal": [-1.0, 8.0, 2.4, -0.06981317007977318, 0.05235987755982989, 0.0]}
+{"sim_time": 286.285, "state": "SUCCEEDED", "detail": "Stable pose achieved, photograph /tmp/auv1215/results/20261215_155326/inspection_1797322027280641074.png", "goal": [-1.0, 8.0, 2.4, -0.06981317007977318, 0.05235987755982989, 0.0]}
+{"sim_time": 286.44, "state": "DEPTH", "detail": "Holding position and selecting safe travel depth", "goal": [0.0, 0.0, 4.0, 0.0, 0.0, 0.0]}
+{"sim_time": 296.90500000000003, "state": "NAVIGATING", "detail": "Nav2 horizontal planning and tracking", "goal": [0.0, 0.0, 4.0, 0.0, 0.0, 0.0]}
+{"sim_time": 349.915, "state": "SETTLING", "detail": "Adjusting final depth and three-axis attitude", "goal": [0.0, 0.0, 4.0, 0.0, 0.0, 0.0]}
+{"sim_time": 354.0, "state": "PHOTOGRAPH", "detail": "Saving attenuated camera photograph", "goal": [0.0, 0.0, 4.0, 0.0, 0.0, 0.0]}
+{"sim_time": 354.08000000000004, "state": "SUCCEEDED", "detail": "Stable pose achieved, photograph /tmp/auv1215/results/20261215_155326/inspection_1797322187813534156.png", "goal": [0.0, 0.0, 4.0, 0.0, 0.0, 0.0]}

@@ -2,6 +2,10 @@
 
 [返回首页](../README.md) · [运行命令](running.md) · [推进器布局](vehicle.md)
 
+**[观看 50 秒巡检视频](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/)** · [按航迹查看五次拍照](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/#route) · [12 月 15 日独立复现](replication.md)
+
+视频的前 11 秒演示面板设置与 RViz 选点，11 秒后展示正式验收中的绕柱、拍照、冰下通行与拒绝上浮。下面保留 12 月 8 日的完整界面截图，方便对照按钮和状态。
+
 ## 在哪儿航行
 
 ![近岸场景俯视，左侧岸坡，水下分布多处障碍](images/v2_ready_overview.png)

@@ -11,4 +11,7 @@
 *.csv text eol=lf
 *.json text eol=lf
 *.png binary
+*.mp4 binary
+*.npy binary
+*.jsonl text eol=lf
 *.stl binary

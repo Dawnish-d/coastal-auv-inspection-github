@@ -1,0 +1,7 @@
+2026-12-15T15:37:20+08:00
+1b066ecd956c34060bc0f247a93e62c4042b1580
+Ubuntu 22.04.5 LTS
+humble
+libignition-gazebo6:amd64	6.18.0-1~jammy
+ros-humble-ros-base	0.10.0-1jammy.20261110.134139
+1f7dbce627e1783c6147c2fcb8c1f1822b46d13de48961341f1d9bc778ff1eeb  src/coastal_auv/worlds/coastal.sdf

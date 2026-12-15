@@ -2,17 +2,27 @@
 
 在 RViz 上选点、拖出艏向，在控制面板设定深度、横滚和俯仰。八推进器航行器会绕过障碍，在终点调整姿态、悬停拍照，最后可按指令返航。
 
-**[打开八推进器交互演示 ↗](https://dawnish-d.github.io/coastal-auv-inspection-github/)** · [艇体与推进器](docs/vehicle.md) · [巡检实录](docs/walkthrough.md) · [安装与运行](docs/running.md) · [实验数据](docs/场景与控制改进验收.md)
+**[▶ 观看 50 秒巡检实录](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/)** · **[旋转艇体，查看八路推力](https://dawnish-d.github.io/coastal-auv-inspection-github/)** · [操作图解](docs/walkthrough.md) · [安装与运行](docs/running.md) · [独立复现记录](docs/replication.md)
 
-[![点击打开交互演示，旋转艇体并查看八路推力](docs/images/thrusters.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/)
+| [Gazebo 艇体近景 · 点击看视频](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/) | [推进器布局 · 点击旋转](https://dawnish-d.github.io/coastal-auv-inspection-github/) |
+| --- | --- |
+| [![Gazebo 左前上方近景](docs/inspection/front.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/) | [![八路推力方向示意](docs/images/thrusters.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/) |
 
-图中编号对应 ROS 话题 `/auv/thruster/t0` 至 `t7`。四个垂推负责升降、横滚和俯仰，两组水平推进器负责进退、侧移和转向。图中的标记透过艇壳显示，便于看清前后两处横推。[查看俯视图和安装坐标](docs/vehicle.md)
+在 Gazebo 俯视图中能看见六个球形标记，另两个横推藏在艇壳内。右图按关节坐标标出了全部八路。四个垂推负责升降、横滚和俯仰，两组水平推进器负责进退、侧移和转向。[查看六张仿真截图和安装坐标](docs/vehicle.md)
 
-## 先看一次巡检
+## 从绕柱到冰下悬停
+
+视频中可直接跳到 **00:11 绕柱、00:19 定姿拍照、00:30 冰下通行、00:46 拒绝上浮**。前 11 秒是补录的操作演示，后续画面来自 12 月 15 日的正式仿真。[沿航迹查看五组相机原图和衰减图](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/#route)
+
+| 独立复现 · 2026-12-15 | 结果 |
+| --- | --- |
+| 任务事件 | 5 次完成并拍照，5 次拒绝，碰撞计数 0 |
+| 五次成功状态中的最大误差 | 平面 3.25 cm，深度 3.92 mm，单轴姿态 1.79° |
+| [复现依据](docs/replication.md) | 从公开提交 `1b066ec` 重新构建，核对任务事件、轨迹与照片 |
 
 从原点前往 `(10, 0)` 时，正中间的立柱挡住了直线航路。航行器向左绕过它，抵达后调整到深度 4.5 m、横滚 8°、俯仰 −6°、艏向 90°。接着前往第二个目标，再从浮冰下方穿过，驶出冰区后上浮，最后返航。
 
-![左图金色为规划路线、青色为实际航迹，右图为实测深度随仿真时间的变化](docs/images/v2_scene_routes_and_depth.png)
+[![11 月 15 日基线。左图金色为规划路线、青色为实际航迹，右图为实测深度](docs/images/v2_scene_routes_and_depth.png)](docs/场景与控制改进验收.md)
 
 **为什么能从冰下通过，却不能在原地上浮？** 在 `(3, 7)`，大块浮冰的底部到达水下 2.8 m。航行器可以在 4.5 m 深处停留，但请求 1.5 m 时目标落入冰体，系统拒绝执行。移到无冰的 `(−1, 8)` 后，航行器成功上浮到 2.4 m。
 
@@ -20,7 +30,7 @@
 | --- | --- |
 | ![水面、浮冰水下部分与艇体](docs/images/under-ice.png) | ![深度4.5米成功，1.5米被拒绝](docs/images/clearance.png) |
 
-2026-11-15 的[扩展验收](docs/data/v2_scene_acceptance.json)中，**5 项航行任务完成，5 项不安全或越限请求被拒绝，碰撞计数为 0**。五次成功时最大的平面误差为 3.08 cm，最大单轴姿态误差为 1.83°。上面的航迹取自这轮验收，界面截图来自 [12 月 8 日独立演示](docs/walkthrough.md)。
+上面的双图取自 [11 月 15 日基线实验](docs/场景与控制改进验收.md)，界面截图来自 [12 月 8 日操作演示](docs/walkthrough.md)。12 月 15 日的实测航迹和拍照点见[交互航迹图](https://dawnish-d.github.io/coastal-auv-inspection-github/inspection/#route)。
 
 ## 试一试
 

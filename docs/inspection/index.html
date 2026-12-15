@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="观看近岸 AUV 绕柱、定姿拍照和冰下通行，沿实测航迹比较五个巡检点的相机原图与衰减效果。">
+<title>近岸水下巡检 · 50 秒仿真实录</title>
+<link rel="stylesheet" href="inspection.css">
+</head>
+<body>
+<header><strong>COASTAL <span>/</span> AUV</strong>
+<nav><a href="#route">航迹与照片</a><a href="#hull">艇体</a><a href="../">八推进器演示 ↗</a><a href="https://github.com/Dawnish-d/coastal-auv-inspection-github">GitHub ↗</a></nav>
+</header>
+<main>
+<div class="eyebrow">GAZEBO FORTRESS　 /　 ROS 2 HUMBLE</div>
+<h1>近岸水下巡检</h1>
+<p class="intro">从 RViz 指定终点，到浮冰下方悬停。看航行器怎样绕开立柱，又为什么拒绝原地上浮。</p>
+<section class="cinema" aria-label="巡检视频">
+  <video controls playsinline preload="auto" muted poster="front.png" aria-label="50 秒巡检实录，画面内含中文字幕，无声"></video>
+  <div class="chapters">
+    <div class="section-title">视频章节 <a href="inspection.mp4" download>下载 MP4 ↓</a></div>
+    <button data-sec="0"><time>00:00</time>选点与艏向复演</button>
+    <button data-sec="11"><time>00:11</time>绕过第一根立柱</button>
+    <button data-sec="19"><time>00:19</time>调整姿态，稳定拍照</button>
+    <button data-sec="30"><time>00:30</time>穿过浮冰下方</button>
+    <button data-sec="46"><time>00:46</time>拒绝上浮到 1.5 m</button>
+  </div>
+</section>
+<p class="note">50 秒 · 1080p · 无声字幕。前 11 秒为验收后补录的操作演示，随后是 D 批正式任务片段。画面倍速相对于录屏时间，下面的航迹使用仿真时间。</p>
+
+<section id="route">
+<div class="eyebrow">2026.12.15　 /　 RUN D</div>
+<h2>沿航迹看五次拍照</h2>
+<p>选择一个停靠点，对照航行器当时的位置、目标深度和相机画面。</p>
+<div id="stops" aria-label="选择拍照位置"></div>
+<div class="grid">
+  <figure class="map">
+    <svg viewBox="0 0 440 360" role="img" aria-label="航迹俯视图，青色为已行驶航段，虚线为后续航段。横轴向右为 x，纵轴向上为 y，单位米。">
+      <defs><pattern id="meter" x="72" y="294" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#274758"/></pattern></defs>
+      <rect width="440" height="360" fill="url(#meter)"/>
+      <g fill="#96b5c5" font-size="13">
+        <text x="20" y="23">+y ↑</text><text x="376" y="340">+x →</text>
+        <path d="M24 335h52" stroke="#96b5c5" stroke-width="2"/><text x="86" y="339">2 m</text>
+      </g>
+      <g fill="#445d68" stroke="#74919e"><circle cx="202" cy="294" r="29.9"/><circle cx="306" cy="164" r="37.7"/></g>
+      <rect x="92.8" y="62.6" width="114.4" height="98.8" fill="#5f9bcd" fill-opacity=".25" stroke="#82b5e8" stroke-dasharray="5 4"/>
+      <text x="150" y="146" text-anchor="middle" fill="#b3d9fa" font-size="14">浮冰投影</text>
+      <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline id="all" stroke="#718999" stroke-dasharray="3 7"/>
+        <polyline id="done" stroke="#64e3cb"/>
+      </g>
+      <g id="points"></g>
+    </svg>
+    <figcaption>青线为已驶航段，虚线为后续航段。每格 1 m，图中仅标出航道附近的两根立柱和大浮冰。</figcaption>
+  </figure>
+  <div class="capture" aria-live="polite">
+    <div class="section-title"><strong id="station"></strong><span id="timestamp"></span></div>
+    <div class="pair">
+      <figure><img id="raw" alt="相机原图" width="240" height="180"><figcaption>相机原图</figcaption></figure>
+      <figure><img id="processed" alt="水下光衰减后的照片" width="240" height="180"><figcaption>水下衰减</figcaption></figure>
+    </div>
+    <dl><div><dt>目标深度</dt><dd id="depth"></dd></div><div><dt>平面误差</dt><dd id="error"></dd></div><div><dt>平均水下光程</dt><dd id="distance"></dd></div></dl>
+    <p id="observation"></p>
+  </div>
+</div>
+<p class="note">照片来自前向 RGB-D 相机。航迹每约 0.5 秒采样，编号标出目标位置，时间取自保存成功事件。<a href="https://github.com/Dawnish-d/coastal-auv-inspection-github/blob/main/docs/replication.md">查看数据与复现记录 ↗</a></p>
+</section>
+
+<section id="hull">
+<div class="eyebrow">GAZEBO　 /　 MODEL</div>
+<h2>从六个视角观察艇体</h2>
+<p>球形标记表示推进器位置。前后两个横推藏在艇壳内，尾部网格只用于显示。<a href="../">查看八路推力的方向 ↗</a></p>
+<div class="gallery">
+  <figure><a href="front.png"><img loading="lazy" src="front.png" alt="左前上方看艇艏和外侧推进器"></a><figcaption>左前上方</figcaption></figure>
+  <figure><a href="top.png"><img loading="lazy" src="top.png" alt="俯视航行器"></a><figcaption>正俯视 · 艇艏朝左</figcaption></figure>
+  <figure><a href="side.png"><img loading="lazy" src="side.png" alt="艇体侧面"></a><figcaption>左舷平视</figcaption></figure>
+  <figure><a href="aft.png"><img loading="lazy" src="aft.png" alt="从斜后方看尾翼与尾桨网格"></a><figcaption>艉部斜视</figcaption></figure>
+  <figure><a href="pier.png"><img loading="lazy" src="pier.png" alt="起点附近的立柱"></a><figcaption>起点与首柱</figcaption></figure>
+  <figure><a href="pass.png"><img loading="lazy" src="pass.png" alt="绕行中的艇体与立柱"></a><figcaption>绕柱途中 · 立柱直径 2.30 m</figcaption></figure>
+</div>
+<p class="note">点图查看 1920 × 1080 原图。前五张取自 A 批，最后一张取自 B 批，均用于展示模型与场景。上方验收数据来自独立的 D 批。</p>
+</section>
+</main>
+<script type="application/json" id="data"><!-- RUN_DATA --></script>
+<script src="inspection.js"></script>
+</body>
+</html>
