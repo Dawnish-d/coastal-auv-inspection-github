@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [任务实录](walkthrough.md) · [运行说明](running.md)
 
-![俯视图，艇艏向右，正向垂推朝向读者](images/thrusters-top.png)
+[![点击打开交互演示。俯视图中艇艏向右，正向垂推朝向读者](images/thrusters-top.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/)
 
 艇艏在右，图的上方为左舷。艇体坐标系原点在 `base_link`，正 x 向前、正 y 向左、正 z 向上。所有推进器中心的 z 都是 0。⊙ 表示正推力朝向读者。面板的深度向下为正，方向与世界坐标 z 相反。
 
@@ -43,7 +43,7 @@ $$
 
 ## 在浏览器里查看
 
-在仓库根目录运行 `python3 scripts/export_viewer.py`，打开 `results/coastal-auv.html`。这一份文件即可离线使用。也可以在根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`，访问 [本地交互视图](http://127.0.0.1:8000/docs/model/)。
+**[打开八推进器交互演示 ↗](https://dawnish-d.github.io/coastal-auv-inspection-github/)**。手机或电脑浏览器均可直接查看，无需登录或安装软件。
 
 1. 选择“布局”，切换斜视、俯视，或拖动旋转。关闭“编号与推力”可单看艇壳。
 2. 点击任意轴，查看 20 N 单轴力或 10 N·m 单轴力矩的最小范数分配。箭头用于辨认方向，准确数值见下方读数。

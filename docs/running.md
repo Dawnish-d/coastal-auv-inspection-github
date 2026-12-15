@@ -2,7 +2,12 @@
 
 [返回首页](../README.md) · [图解操作](walkthrough.md) · [验收结果](场景与控制改进验收.md)
 
-## 没有 ROS 也能看的部分
+## 在线查看与离线使用
+
+**[直接打开八推进器交互演示 ↗](https://dawnish-d.github.io/coastal-auv-inspection-github/)**。在浏览器中即可旋转艇体、切换六种动作和查看巡检记录，无需下载仓库。
+
+<details>
+<summary>可选：导出离线网页或重绘实验曲线</summary>
 
 下载仓库 ZIP 并解压，或用 Git 克隆。在仓库根目录运行以下命令，Windows 可将 `python3` 换为 `py -3`。
 
@@ -17,6 +22,8 @@ python3 scripts/plot_scene_results.py --archive
 ```
 
 结果写入 `results/archive_plots/`。输入为[验收路径](data/v2_scene_acceptance.json)、[仿真轨迹](data/trajectory.csv)、[光学对照数据](data/v2_scene_optical_validation.json)和[六张照片](data/optical/)。重绘使用仓库里的障碍配置，请在修改场景前运行。
+
+</details>
 
 ## 安装仿真依赖
 

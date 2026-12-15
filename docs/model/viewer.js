@@ -223,6 +223,6 @@ async function init() {
   render();
 }
 init().catch(err=>{
-  $('#note').textContent='加载失败。请在仓库根目录运行 python3 -m http.server 8000 --bind 127.0.0.1，再打开 http://127.0.0.1:8000/docs/model/ 。';
+  $('#note').textContent='未能加载艇体数据。请刷新页面重试，或从上方项目链接查看推进器布局图。';
   console.error(err);
 });

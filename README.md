@@ -2,9 +2,9 @@
 
 在 RViz 上选点、拖出艏向，在控制面板设定深度、横滚和俯仰。八推进器航行器会绕过障碍，在终点调整姿态、悬停拍照，最后可按指令返航。
 
-[艇体与推进器](docs/vehicle.md) · [巡检实录](docs/walkthrough.md) · [安装与运行](docs/running.md) · [实验数据](docs/场景与控制改进验收.md)
+**[打开八推进器交互演示 ↗](https://dawnish-d.github.io/coastal-auv-inspection-github/)** · [艇体与推进器](docs/vehicle.md) · [巡检实录](docs/walkthrough.md) · [安装与运行](docs/running.md) · [实验数据](docs/场景与控制改进验收.md)
 
-![基于 Tethys 艇体网格与 Gazebo 关节坐标绘制的八推进器正推力方向图](docs/images/thrusters.png)
+[![点击打开交互演示，旋转艇体并查看八路推力](docs/images/thrusters.png)](https://dawnish-d.github.io/coastal-auv-inspection-github/)
 
 图中编号对应 ROS 话题 `/auv/thruster/t0` 至 `t7`。四个垂推负责升降、横滚和俯仰，两组水平推进器负责进退、侧移和转向。图中的标记透过艇壳显示，便于看清前后两处横推。[查看俯视图和安装坐标](docs/vehicle.md)
 
@@ -24,11 +24,7 @@
 
 ## 试一试
 
-**只看艇体和推力**，电脑有 Python 3 即可。在仓库根目录执行下面的命令，双击生成的 `results/coastal-auv.html`。拖动艇体可旋转，点击“偏航 +”可看差推，选择“仿真记录”可按时间查看八路指令。
-
-```bash
-python3 scripts/export_viewer.py
-```
+**[在线查看艇体和推力](https://dawnish-d.github.io/coastal-auv-inspection-github/)**，手机和电脑浏览器均可直接打开。拖动艇体旋转，点击“偏航 +”查看差推，选择“仿真记录”拖动时间轴，查看巡检中各路推力的变化。
 
 **运行完整仿真**，使用 Ubuntu 22.04 桌面、ROS 2 Humble 和 Gazebo Fortress。首次使用请先按[安装指南](docs/running.md)装好依赖。
 
